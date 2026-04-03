@@ -634,13 +634,17 @@
    LAYER: components
    --------------------------------------------------------------------------- */
 
-@layer components {
-  .staking-grid {
-    grid-template-areas:
-      "ether header glyph"
-      "decorator content content";
-  }
+@utility staking-grid {
+  grid-template-areas:
+    "ether header glyph"
+    "decorator content content";
+}
 
+@utility area-glyph {
+  grid-area: glyph;
+}
+
+@layer components {
   .staking-grid-stacked {
     grid-template-areas:
       "ether"
@@ -658,10 +662,6 @@
 
   .area-content {
     grid-area: content;
-  }
-
-  .area-glyph {
-    grid-area: glyph;
   }
 
   .gold {
