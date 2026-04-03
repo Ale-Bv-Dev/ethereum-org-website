@@ -69,10 +69,10 @@ const ToolModalContents = async ({ tool }: { tool: DeveloperTool }) => {
             className="lowercase"
           />
         </div>
-        <div className="-mt-2 max-h-[16lh] overflow-y-auto [mask-image:linear-gradient(to_top,transparent,white_2rem,white_calc(100%-1rem),transparent)] pt-2 pb-4">
+        <div className="-mt-6 max-h-[16lh] overflow-y-auto [mask-image:linear-gradient(to_top,transparent,white_2rem,white_calc(100%-1rem),transparent)] pt-2 pb-4">
           {await renderSimpleMarkdown(tool.description, mdComponentOverrides)}
         </div>
-        <div className="!mt-8 space-y-2">
+        <div className="mt-4 space-y-2">
           <p>{t("page-developers-tools-modal-links")}</p>
           <div className="flex flex-wrap gap-2">
             {tool.website && (

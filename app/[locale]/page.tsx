@@ -420,7 +420,7 @@ const Page = async (props: { params: Promise<PageParams> }) => {
       <MainArticle className="flex w-full flex-col items-center" dir={dir}>
         <HomeHero />
         <div className="w-full space-y-32 px-4 md:mx-6 lg:space-y-48">
-          <div className="-mb-8 grid w-full grid-cols-2 gap-x-4 gap-y-8 border-b py-20 md:grid-cols-4 md:gap-x-10 lg:-mb-12">
+          <div className="grid w-full grid-cols-2 gap-x-4 gap-y-8 border-b py-20 md:grid-cols-4 md:gap-x-10">
             {subHeroCTAs.map(
               ({ label, description, href, className, Svg }, idx) => {
                 const Link = (
@@ -463,7 +463,7 @@ const Page = async (props: { params: Promise<PageParams> }) => {
           <Section
             id="what-is-ethereum"
             variant="responsiveFlex"
-            className="md:flex-row-reverse"
+            className="-mt-8 md:flex-row-reverse lg:-mt-12"
           >
             <SectionBanner>
               <HomepageSectionImage sectionId="what-is-ethereum" alt="" />
