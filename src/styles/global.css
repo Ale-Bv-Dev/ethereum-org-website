@@ -575,7 +575,8 @@
   code,
   kbd,
   samp {
-    @apply font-monospace text-base leading-base;
+    @apply font-monospace text-base;
+    line-height: var(--leading-base);
   }
 
   /* TODO: remove these global styles when the list component migration is complete */
