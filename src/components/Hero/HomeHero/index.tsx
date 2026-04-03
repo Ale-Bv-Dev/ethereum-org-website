@@ -1,5 +1,5 @@
 import { getImageProps, type StaticImageData } from "next/image"
-import { getLocale, getTranslations } from "next-intl/server"
+import { getTranslations } from "next-intl/server"
 
 import type { ClassNameProp } from "@/lib/types"
 
@@ -23,8 +23,7 @@ const HomeHero = async ({
   image2xl,
   alt: altProp,
 }: HomeHeroProps) => {
-  const locale = await getLocale()
-  const t = await getTranslations({ locale, namespace: "page-index" })
+  const t = await getTranslations("page-index")
 
   const baseImage = image ?? heroBase
   const xlImage = image2xl ?? image ?? hero2xl
@@ -48,6 +47,11 @@ const HomeHero = async ({
     props: { srcSet: srcSetBase, ...rest },
   } = getImageProps({ ...common, ...baseImage, quality: 5 })
 
+  // Remove blurWidth/blurHeight from rest to avoid React DOM warnings
+  // (Next.js getImageProps includes them but they're not valid HTML attributes)
+  delete (rest as Record<string, unknown>).blurWidth
+  delete (rest as Record<string, unknown>).blurHeight
+
   return (
     <div className={cn("w-full", className)}>
       <div className="h-[240px] overflow-hidden md:h-[380px] lg:h-[480px]">
@@ -67,12 +71,12 @@ const HomeHero = async ({
           <img {...rest} alt={alt} className="h-full w-full object-cover" />
         </picture>
       </div>
-      <div className="flex flex-col items-center border-t-[3px] border-primary-low-contrast px-4 py-10 text-center">
+      <div className="border-primary-low-contrast flex flex-col items-center border-t-[3px] px-4 py-10 text-center">
         <div className="flex flex-col items-center">
           <LanguageMorpher />
           <div className="flex flex-col items-center gap-y-5 lg:max-w-2xl">
             <h1 className="font-black">{t("page-index-title")}</h1>
-            <p className="max-w-96 text-md text-body-medium lg:text-lg">
+            <p className="text-md text-body-medium max-w-96 lg:text-lg">
               {t("page-index-description")}
             </p>
           </div>

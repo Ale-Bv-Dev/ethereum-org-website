@@ -16,6 +16,8 @@ import rehypeImg from "@/lib/md/rehypeImg"
 import remarkInferToc from "@/lib/md/remarkInferToc"
 import { remarkPreserveJsx } from "@/lib/md/remarkPreserveJsx"
 
+type SerializeOptions = NonNullable<MDXRemoteProps["options"]>
+
 // Preprocess the markdown content
 function preprocessMarkdown(content: string) {
   // Replace heading IDs without escaping to escaped version
