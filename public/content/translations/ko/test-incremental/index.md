@@ -11,7 +11,7 @@ summaryPoints:
   - 테스트넷에 배포하고 온체인에서 검증하기
 ---
 
-스마트 컨트랙트는 이더리움 블록체인에 저장된 자동 실행 프로그램입니다. 한 번 배포되면 프로그래밍된 대로 정확히 실행되며 변경할 수 없습니다. 이 가이드는 첫 번째 컨트랙트 작성부터 라이브 네트워크에 배포하는 것까지의 전체 수명 주기를 안내합니다.
+스마트 컨트랙트는 이더리움 블록체인에 존재하며 트리거될 때 자동으로 실행되는 프로그램입니다. 배포된 후에는 불변이므로 아무도 그 동작을 변경할 수 없습니다. 이 가이드는 첫 번째 컨트랙트를 작성하는 것부터 퍼블릭 네트워크에서 검증하는 것까지의 전체 워크플로를 다룹니다.
 
 ## 개발 환경 {#development-environment}
 
@@ -24,6 +24,8 @@ summaryPoints:
 ![Contract deployment flow](/images/developers/deploy-flow-v2.png)
 
 ## 컨트랙트 작성하기 {#writing-your-contract}
+
+## 컨트랙트 작성하기
 
 ### 기본 구조 {#basic-structure}
 
@@ -49,9 +51,10 @@ contract SimpleStorage {
 
 ### "가스"란 무엇이며 왜 중요한가요? {#what-is-gas}
 
-EVM의 모든 작업에는 [가스](/developers/docs/gas/)가 소비됩니다. 표준 ERC-20 전송은 약 21,000 가스 단위를 사용하는 반면, 복잡한 탈중앙화 금융 (DeFi) 상호작용은 300,000 이상을 소비할 수 있습니다. 총 트랜잭션 수수료는 (기본 수수료 + 우선순위 수수료) * 사용된 가스로 계산되며, Wei로 지불됩니다. 예를 들어, 기본 수수료가 30 Gwei이고 팁이 2 Gwei일 때 21,000 가스를 사용하는 전송 비용은 (30 + 2) * 21,000 = 672,000 Gwei입니다. 로직이 복잡할수록 사용자가 지불해야 하는 수수료가 높아집니다.
+### "가스"란 무엇이며 왜 중요한가요?
+EVM의 모든 작업에는 [가스](/developers/docs/gas/)가 소비됩니다. 표준 ERC-20 전송은 약 21,000 가스 단위를 사용하는 반면, 복잡한 탈중앙화 금융 (DeFi) 상호작용은 500,000 이상을 소비할 수 있습니다. 총 트랜잭션 수수료는 (base_fee + priority_fee) * gas_used로 계산되며, Wei로 지불됩니다. 예를 들어, 기본 수수료가 30 Gwei이고 팁이 2 Gwei일 때 21,000 가스를 사용하는 전송 비용은 (30 + 2) * 21,000 = 672,000 Gwei입니다. 복잡성이 높을수록 최종 사용자의 비용이 높아집니다.
 
-<ExpandableCard title="How are gas fees calculated?" eventCategory="/test-incremental" eventName="clicked gas fees">
+<ExpandableCard title="가스 수수료는 어떻게 계산되나요?" eventCategory="/test-incremental" eventName="clicked gas fees">
 
 가스 수수료는 `base_fee + priority_fee`에 소비된 가스 단위를 곱하여 계산됩니다. 기본 수수료는 네트워크 혼잡도에 따라 동적으로 조정되는 반면, 우선순위 수수료(팁)는 검증자가 트랜잭션을 포함하도록 장려합니다. [Blocknative Gas Estimator](https://www.blocknative.com/gas-estimator)와 같은 도구를 사용하여 비용을 추정할 수 있습니다.
 
@@ -113,25 +116,6 @@ def run_coverage(project_path):
 메인넷에 배포하기 전에 항상 컨트랙트를 감사(audit)하세요. [오픈제플린 Defender](https://www.openzeppelin.com/defender)와 같은 도구를 사용하고, [Trail of Bits](https://www.trailofbits.com/) 또는 [오픈제플린](https://www.openzeppelin.com/security-audits)과 같은 회사의 전문적인 감사를 고려해 보세요.
 
 </InfoBanner>
-
-### 배포 체크리스트 {#community-resources}
-
-| 단계 | 도구 | 상태 |
-| --- | --- | --- |
-| 컴파일 | `solc` 또는 [Hardhat](https://hardhat.org/docs) | 필수 |
-| 테스트 | [Foundry](https://book.getfoundry.sh/forge/tests) | 필수 |
-| 배포 | [Remix](https://remix.ethereum.org/) | 선택 |
-| 검증 | [Blockscout](https://eth.blockscout.com/) | 권장 |
-
-<Alert variant="update">
-<AlertEmoji text=":bulb:"/>
-<AlertContent className="justify-between flex-row items-center">
-  <div>첫 번째 컨트랙트를 배포할 준비가 되셨나요?</div>
-  <ButtonLink href="/developers/tutorials/hello-world-smart-contract/">
-    단계별 튜토리얼 따라하기
-  </ButtonLink>
-</AlertContent>
-</Alert>
 
 ## 커뮤니티 리소스 {#further-reading}
 
