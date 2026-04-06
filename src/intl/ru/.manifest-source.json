@@ -1,11 +1,11 @@
 {
   "version": 1,
   "sourceFile": "src/intl/en/test-incremental.json",
-  "generatedAt": "2026-04-06T22:17:17.939Z",
-  "rootHash": "49f3b6422ea7",
+  "generatedAt": "2026-04-06T22:51:40.674Z",
+  "rootHash": "49b86fc90598",
   "tree": {
-    "contentHash": "f55695e64cbb",
-    "anchorHash": "328c62dbbec6",
+    "contentHash": "cf64872e2169",
+    "anchorHash": "64a371a3357a",
     "children": {
       "title": {
         "contentHash": "06043d852aa0",
@@ -16,7 +16,7 @@
         "anchorHash": "e3b0c44298fc"
       },
       "cta-primary": {
-        "contentHash": "61e8d44ad423",
+        "contentHash": "c5d0453e23e4",
         "anchorHash": "e3b0c44298fc"
       },
       "cta-secondary": {
@@ -52,7 +52,7 @@
       },
       "footnote": {
         "contentHash": "b39fd78490e5",
-        "anchorHash": "0b65267e4713",
+        "anchorHash": "74eda645983c",
         "children": {
           "prose:3": {
             "contentHash": "b2e54f498eb4",
@@ -60,7 +60,7 @@
           },
           "html-tag:0": {
             "contentHash": "3dee05652774",
-            "anchorHash": "2437e4f6179a"
+            "anchorHash": "fc9ce61c6ac5"
           },
           "prose:4": {
             "contentHash": "0e4bb10f4611",
@@ -95,10 +95,6 @@
       },
       "filter-label": {
         "contentHash": "169c71a2726d",
-        "anchorHash": "e3b0c44298fc"
-      },
-      "empty-results": {
-        "contentHash": "44832184b286",
         "anchorHash": "e3b0c44298fc"
       },
       "nested": {
@@ -310,7 +306,6 @@
       "banner-text",
       "footnote",
       "filter-label",
-      "empty-results",
       "nested",
       "icon-link",
       "multi-link-sentence",
