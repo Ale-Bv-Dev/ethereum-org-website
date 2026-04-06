@@ -52,6 +52,7 @@ contract SimpleStorage {
 ### "가스"란 무엇이며 왜 중요한가요? {#what-is-gas}
 
 ### "가스"란 무엇이며 왜 중요한가요?
+
 EVM의 모든 작업에는 [가스](/developers/docs/gas/)가 소비됩니다. 표준 ERC-20 전송은 약 21,000 가스 단위를 사용하는 반면, 복잡한 탈중앙화 금융 (DeFi) 상호작용은 500,000 이상을 소비할 수 있습니다. 총 트랜잭션 수수료는 (base_fee + priority_fee) * gas_used로 계산되며, Wei로 지불됩니다. 예를 들어, 기본 수수료가 30 Gwei이고 팁이 2 Gwei일 때 21,000 가스를 사용하는 전송 비용은 (30 + 2) * 21,000 = 672,000 Gwei입니다. 복잡성이 높을수록 최종 사용자의 비용이 높아집니다.
 
 <ExpandableCard title="가스 수수료는 어떻게 계산되나요?" eventCategory="/test-incremental" eventName="clicked gas fees">
@@ -120,8 +121,6 @@ def run_coverage(project_path):
 ## 커뮤니티 리소스 {#further-reading}
 
 더 깊은 이해를 원하신다면 [이더리움 백서](/whitepaper/)를 탐색하고, [Solidity 문서](https://docs.soliditylang.org/)를 검토하며, [오픈제플린](https://www.openzeppelin.com/contracts)에서 실제 컨트랙트를 연구해 보세요.
-
-<CategoryAppsGrid category="developer-tools" />
 
 ## 더 읽을거리
 

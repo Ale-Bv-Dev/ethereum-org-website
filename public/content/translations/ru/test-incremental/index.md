@@ -25,8 +25,6 @@ summaryPoints:
 
 ## Написание контракта {#writing-your-contract}
 
-
-
 ### Базовая структура {#basic-structure}
 
 Каждый контракт на Solidity начинается с указания версии (pragma) и объявления контракта. Вот минимальный пример:
@@ -118,8 +116,6 @@ def run_coverage(project_path):
 ## Ресурсы сообщества {#further-reading}
 
 Для более глубокого понимания изучите [белую книгу Эфириума](/whitepaper/), ознакомьтесь с [документацией Solidity](https://docs.soliditylang.org/) и рассмотрите реальные контракты в [ОпенЗеппелин](https://www.openzeppelin.com/contracts).
-
-<CategoryAppsGrid category="developer-tools" />
 
 ## Дополнительная литература
 
