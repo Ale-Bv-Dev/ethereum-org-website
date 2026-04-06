@@ -1,7 +1,7 @@
 ---
 title: "سمارٹ کنٹریکٹس بنانا اور تعینات کرنا"
 description: "ایتھیریم نیٹ ورک پر سمارٹ کنٹریکٹس لکھنے، ٹیسٹ کرنے اور تعینات کرنے کے لیے ایک عملی گائیڈ۔"
-image: /images/developers/smart-contracts-hero.png
+image: /images/developers/smart-contracts-hero-v2.png
 alt: "سمارٹ کنٹریکٹ کی تعیناتی کا خاکہ"
 lang: ur
 emoji: ":computer:"
@@ -52,6 +52,7 @@ contract SimpleStorage {
 ### "گیس" کیا ہے اور یہ کیوں اہم ہے؟ {#what-is-gas}
 
 ### "گیس" کیا ہے اور یہ کیوں اہم ہے؟
+
 EVM میں ہر آپریشن پر [گیس](/developers/docs/gas/) خرچ ہوتی ہے۔ ایک معیاری <span dir="ltr">ERC-20</span> منتقلی میں تقریباً <span dir="ltr">21,000</span> گیس یونٹس استعمال ہوتے ہیں، جبکہ ایک پیچیدہ غیر مرکزی مالیات (DeFi) انٹرایکشن میں <span dir="ltr">500,000</span> یا اس سے زیادہ خرچ ہو سکتے ہیں۔ کل لین دین کی فیس کا حساب <span dir="ltr">(base_fee + priority_fee) * gas_used</span> کے طور پر لگایا جاتا ہے، جو Wei میں قابلِ ادائیگی ہے۔ مثال کے طور پر، <span dir="ltr">30 Gwei</span> کی بنیادی فیس اور <span dir="ltr">2 Gwei</span> ٹپ کے ساتھ <span dir="ltr">21,000</span> گیس استعمال کرنے والی منتقلی کی لاگت <span dir="ltr">(30 + 2) * 21,000 = 672,000 Gwei</span> ہوتی ہے۔ زیادہ پیچیدگی کا مطلب آخری صارفین کے لیے زیادہ اخراجات ہیں۔
 
 <ExpandableCard title="گیس کی فیس کا حساب کیسے لگایا جاتا ہے؟" eventCategory="/test-incremental" eventName="clicked gas fees">
@@ -120,8 +121,6 @@ def run_coverage(project_path):
 ## کمیونٹی کے وسائل {#further-reading}
 
 گہری سمجھ کے لیے، [ایتھیریم وائٹ پیپر](/whitepaper/) دریافت کریں، [Solidity کی دستاویزات](https://docs.soliditylang.org/) کا جائزہ لیں، اور [اوپن زیپلن](https://www.openzeppelin.com/contracts) پر حقیقی دنیا کے کنٹریکٹس کا مطالعہ کریں۔
-
-<CategoryAppsGrid category="developer-tools" />
 
 ## مزید مطالعہ
 

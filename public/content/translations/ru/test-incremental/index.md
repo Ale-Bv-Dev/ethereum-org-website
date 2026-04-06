@@ -1,7 +1,7 @@
 ---
 title: "Создание и развертывание смарт-контрактов"
 description: "Практическое руководство по написанию, тестированию и развертыванию смарт-контрактов в сети Эфириум."
-image: /images/developers/smart-contracts-hero.png
+image: /images/developers/smart-contracts-hero-v2.png
 alt: "Диаграмма развертывания смарт-контракта"
 lang: ru
 emoji: ":computer:"
@@ -52,6 +52,7 @@ contract SimpleStorage {
 ### Что такое «газ» и почему он важен? {#what-is-gas}
 
 ### Что такое «Газ» и почему он важен?
+
 Каждая операция в EVM стоит [Газа](/developers/docs/gas/). Стандартный перевод ERC-20 использует примерно 21 000 единиц Газа, в то время как сложное взаимодействие в сфере децентрализованных финансов (DeFi) может потреблять 500 000 или более. Общая комиссия за транзакцию рассчитывается как (base_fee + priority_fee) * gas_used и оплачивается в Wei. Например, перевод с использованием 21 000 Газа при базовой комиссии в 30 Gwei с чаевыми в 2 Gwei стоит (30 + 2) * 21 000 = 672 000 Gwei. Более высокая сложность означает более высокие затраты для конечных пользователей.
 
 <ExpandableCard title="Как рассчитываются комиссии за Газ?" eventCategory="/test-incremental" eventName="clicked gas fees">
@@ -119,8 +120,6 @@ def run_coverage(project_path):
 ## Ресурсы сообщества {#further-reading}
 
 Для более глубокого понимания изучите [белую книгу Эфириума](/whitepaper/), ознакомьтесь с [документацией Solidity](https://docs.soliditylang.org/) и рассмотрите реальные контракты в [ОпенЗеппелин](https://www.openzeppelin.com/contracts).
-
-<CategoryAppsGrid category="developer-tools" />
 
 ## Дополнительная литература
 
