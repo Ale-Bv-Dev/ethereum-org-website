@@ -11,7 +11,7 @@ summaryPoints:
   - ٹیسٹ نیٹ پر تعینات کریں اور آن چین تصدیق کریں
 ---
 
-سمارٹ کنٹریکٹس خود کار طریقے سے چلنے والے پروگرام ہیں جو ایتھیریم بلاک چین پر محفوظ ہوتے ہیں۔ ایک بار تعینات ہونے کے بعد، وہ بالکل اسی طرح چلتے ہیں جیسا کہ پروگرام کیا گیا ہو اور انہیں تبدیل نہیں کیا جا سکتا۔ یہ گائیڈ آپ کو اپنا پہلا کنٹریکٹ لکھنے سے لے کر اسے لائیو نیٹ ورک پر تعینات کرنے تک کے مکمل لائف سائیکل سے آگاہ کرتی ہے۔
+سمارٹ کنٹریکٹس ایسے پروگرام ہیں جو ایتھیریم بلاک چین پر موجود ہوتے ہیں اور ٹرگر ہونے پر خود بخود چلتے ہیں۔ ایک بار تعینات ہونے کے بعد یہ ناقابلِ تبدیلی ہوتے ہیں، جس کا مطلب ہے کہ کوئی بھی ان کے رویے کو تبدیل نہیں کر سکتا۔ یہ گائیڈ آپ کا پہلا کنٹریکٹ لکھنے سے لے کر اسے پبلک نیٹ ورک پر تصدیق کرنے تک کے مکمل ورک فلو کا احاطہ کرتی ہے۔
 
 ## ڈیولپمنٹ کا ماحول {#development-environment}
 
@@ -24,6 +24,8 @@ summaryPoints:
 ![Contract deployment flow](/images/developers/deploy-flow-v2.png)
 
 ## اپنا کنٹریکٹ لکھنا {#writing-your-contract}
+
+## اپنا کنٹریکٹ لکھنا
 
 ### بنیادی ڈھانچہ {#basic-structure}
 
@@ -49,11 +51,12 @@ contract SimpleStorage {
 
 ### "گیس" کیا ہے اور یہ کیوں اہم ہے؟ {#what-is-gas}
 
-EVM میں ہر آپریشن پر [گیس](/developers/docs/gas/) خرچ ہوتی ہے۔ ایک معیاری <span dir="ltr">ERC-20</span> منتقلی میں تقریباً <span dir="ltr">21,000</span> گیس یونٹس استعمال ہوتے ہیں، جبکہ ایک پیچیدہ غیر مرکزی مالیات (DeFi) کے تعامل میں <span dir="ltr">300,000</span> یا اس سے زیادہ خرچ ہو سکتے ہیں۔ کل لین دین کی فیس کا حساب <span dir="ltr">(base_fee + priority_fee) * gas_used</span> کے طور پر کیا جاتا ہے، جو Wei میں قابل ادائیگی ہے۔ مثال کے طور پر، <span dir="ltr">30 Gwei</span> کی بنیادی فیس اور <span dir="ltr">2 Gwei</span> ٹپ کے ساتھ <span dir="ltr">21,000</span> گیس استعمال کرنے والی منتقلی کی قیمت <span dir="ltr">(30 + 2) * 21,000 = 672,000 Gwei</span> ہوتی ہے۔ زیادہ پیچیدہ لاجک کا مطلب صارفین کے لیے زیادہ فیس ہے۔
+### "گیس" کیا ہے اور یہ کیوں اہم ہے؟
+EVM میں ہر آپریشن پر [گیس](/developers/docs/gas/) خرچ ہوتی ہے۔ ایک معیاری <span dir="ltr">ERC-20</span> منتقلی میں تقریباً <span dir="ltr">21,000</span> گیس یونٹس استعمال ہوتے ہیں، جبکہ ایک پیچیدہ غیر مرکزی مالیات (DeFi) انٹرایکشن میں <span dir="ltr">500,000</span> یا اس سے زیادہ خرچ ہو سکتے ہیں۔ کل لین دین کی فیس کا حساب <span dir="ltr">(base_fee + priority_fee) * gas_used</span> کے طور پر لگایا جاتا ہے، جو Wei میں قابلِ ادائیگی ہے۔ مثال کے طور پر، <span dir="ltr">30 Gwei</span> کی بنیادی فیس اور <span dir="ltr">2 Gwei</span> ٹپ کے ساتھ <span dir="ltr">21,000</span> گیس استعمال کرنے والی منتقلی کی لاگت <span dir="ltr">(30 + 2) * 21,000 = 672,000 Gwei</span> ہوتی ہے۔ زیادہ پیچیدگی کا مطلب آخری صارفین کے لیے زیادہ اخراجات ہیں۔
 
-<ExpandableCard title="How are gas fees calculated?" eventCategory="/test-incremental" eventName="clicked gas fees">
+<ExpandableCard title="گیس کی فیس کا حساب کیسے لگایا جاتا ہے؟" eventCategory="/test-incremental" eventName="clicked gas fees">
 
-گیس کی فیس کا حساب `base_fee + priority_fee` کو استعمال شدہ گیس یونٹس سے ضرب دے کر کیا جاتا ہے۔ بنیادی فیس نیٹ ورک کے ہجوم کی بنیاد پر متحرک طور پر ایڈجسٹ ہوتی ہے، جبکہ ترجیحی فیس (ٹپ) توثیق کاروں کو آپ کی ٹرانزیکشن شامل کرنے کی ترغیب دیتی ہے۔ آپ [Blocknative Gas Estimator](https://www.blocknative.com/gas-estimator) جیسے ٹولز کا استعمال کر کے اخراجات کا تخمینہ لگا سکتے ہیں۔
+گیس کی فیس کا حساب `base_fee + priority_fee` کو استعمال شدہ گیس یونٹس سے ضرب دے کر لگایا جاتا ہے۔ بنیادی فیس نیٹ ورک کے ہجوم کی بنیاد پر متحرک طور پر ایڈجسٹ ہوتی ہے، جبکہ ترجیحی فیس (ٹپ) توثیق کاروں کو آپ کی ٹرانزیکشن شامل کرنے کی ترغیب دیتی ہے۔ آپ [Blocknative Gas Estimator](https://www.blocknative.com/gas-estimator) جیسے ٹولز کا استعمال کر کے اخراجات کا تخمینہ لگا سکتے ہیں۔
 
 </ExpandableCard>
 
@@ -113,25 +116,6 @@ def run_coverage(project_path):
 مین نیٹ پر تعینات کرنے سے پہلے ہمیشہ اپنے کنٹریکٹس کا آڈٹ کریں۔ [OpenZeppelin Defender](https://www.openzeppelin.com/defender) جیسے ٹولز کا استعمال کریں اور [Trail of Bits](https://www.trailofbits.com/) یا [اوپن زیپلن](https://www.openzeppelin.com/security-audits) جیسی فرموں سے پیشہ ورانہ آڈٹ پر غور کریں۔
 
 </InfoBanner>
-
-### تعیناتی کی چیک لسٹ {#community-resources}
-
-| مرحلہ | ٹول | حیثیت |
-| --- | --- | --- |
-| کمپائل | `solc` یا [Hardhat](https://hardhat.org/docs) | درکار ہے |
-| ٹیسٹ | [Foundry](https://book.getfoundry.sh/forge/tests) | درکار ہے |
-| تعینات کریں | [Remix](https://remix.ethereum.org/) | اختیاری |
-| تصدیق کریں | [Blockscout](https://eth.blockscout.com/) | تجویز کردہ |
-
-<Alert variant="update">
-<AlertEmoji text=":bulb:"/>
-<AlertContent className="justify-between flex-row items-center">
-  <div>کیا آپ اپنا پہلا کنٹریکٹ تعینات کرنے کے لیے تیار ہیں؟</div>
-  <ButtonLink href="/developers/tutorials/hello-world-smart-contract/">
-    ہمارے مرحلہ وار ٹیوٹوریل پر عمل کریں
-  </ButtonLink>
-</AlertContent>
-</Alert>
 
 ## کمیونٹی کے وسائل {#further-reading}
 
