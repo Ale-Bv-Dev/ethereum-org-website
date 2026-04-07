@@ -91,7 +91,7 @@ const CardTag = (props: ChildOnlyProp) => (
 const AddressCard = (props: ChildOnlyProp) => {
   return (
     <div
-      className="border-border shadow-table mb-8 max-w-full rounded-sm border lg:sticky lg:top-28 lg:max-w-[560px]"
+      className="border-border shadow-table mb-8 max-w-full rounded-xs border lg:sticky lg:top-28 lg:max-w-[560px]"
       {...props}
     />
   )
@@ -99,7 +99,7 @@ const AddressCard = (props: ChildOnlyProp) => {
 
 const Address = (props: ChildOnlyProp) => (
   <div
-    className="font-monospace leading-xs mb-4 flex-wrap rounded-sm text-[2rem] uppercase"
+    className="font-monospace leading-xs mb-4 flex-wrap rounded-xs text-[2rem] uppercase"
     {...props}
   />
 )
@@ -129,7 +129,7 @@ const Caption = (props: ChildOnlyProp) => (
 
 const Blockie = (props: { src: string }) => (
   <Image
-    className="rounded-sm"
+    className="rounded-xs"
     src={props.src}
     alt={""}
     height={64}

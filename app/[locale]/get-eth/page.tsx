@@ -58,7 +58,7 @@ type CardProps = {
 }
 
 const StyledCard = ({ children, emoji, title, description }: CardProps) => (
-  <Card className="flex flex-col rounded-sm border">
+  <Card className="flex flex-col rounded-xs border">
     <CardHeader className="space-y-4">
       <Emoji text={emoji} className="text-5xl leading-none" />
       <CardTitle>{title}</CardTitle>

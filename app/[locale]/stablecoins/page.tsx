@@ -496,7 +496,7 @@ async function Page(props: { params: Promise<PageParams> }) {
               <div className="mb-16 grid grid-cols-1 gap-16 lg:grid-cols-2">
                 {editorsChoices.map((choice, idx) => (
                   <Flex
-                    className="border-border-high-contrast bg-background text-body w-full flex-col-reverse justify-between gap-x-8 rounded-sm border p-8 sm:flex-row"
+                    className="border-border-high-contrast bg-background text-body w-full flex-col-reverse justify-between gap-x-8 rounded-xs border p-8 sm:flex-row"
                     key={idx}
                     style={{
                       boxShadow: `0.75rem 0.75rem 0 hsla(var(--${choice.shadowColor}-500), 0.25)`,

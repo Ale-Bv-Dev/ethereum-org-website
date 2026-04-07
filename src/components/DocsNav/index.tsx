@@ -47,7 +47,7 @@ const CardLink = ({ docData, isPrev, contentNotTranslated }: CardLinkProps) => {
     <BaseLink
       href={docData.href}
       className={cn(
-        "group border-primary bg-background flex w-full items-center rounded-sm border !no-underline",
+        "group border-primary bg-background flex w-full items-center rounded-xs border !no-underline",
         isPrev ? "justify-start" : "justify-end",
         "hover:border-primary-hover"
       )}

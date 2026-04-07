@@ -127,7 +127,7 @@ const CustomRadio = ({
       data-selected-correct={isSelectedCorrect || undefined}
       className={cn(
         "bg-background-highlight text-body w-full cursor-pointer gap-2 rounded p-2 text-start data-[answer-visible]:cursor-default",
-        "hover:outline-primary hover:outline hover:outline-1 hover:data-[answer-visible]:outline-none",
+        "hover:outline-primary hover:outline hover:outline-1 hover:data-[answer-visible]:outline-hidden",
         "data-[state='checked']:data-[answer-visible]:bg-error",
         "data-[state='checked']:data-[answer-visible]:data-[selected-correct]:bg-success",
         "data-[state='checked']:text-white",

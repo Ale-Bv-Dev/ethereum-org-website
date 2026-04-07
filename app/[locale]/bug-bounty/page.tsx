@@ -514,7 +514,7 @@ export default async function Page(props: { params: Promise<Params> }) {
               {/* Out of Scope */}
               <div
                 id="out-of-scope"
-                className="bg-background-highlight m-4 flex-[1_1_100%] overflow-hidden rounded-sm border border-solid p-6"
+                className="bg-background-highlight m-4 flex-[1_1_100%] overflow-hidden rounded-xs border border-solid p-6"
               >
                 <H2>{t("page-upgrades-bug-bounty-not-included")}</H2>
                 <p className="text-body-medium mb-6">
@@ -579,7 +579,7 @@ export default async function Page(props: { params: Promise<Params> }) {
               </div>
 
               {/* Bug Hunting Rules */}
-              <div className="bg-background-highlight m-4 flex-[1_1_100%] overflow-hidden rounded-sm border border-solid p-6">
+              <div className="bg-background-highlight m-4 flex-[1_1_100%] overflow-hidden rounded-xs border border-solid p-6">
                 <H2 id="rules">{t("page-upgrades-bug-bounty-hunting")}</H2>
                 <Text className="text-body-medium italic">
                   {t("page-upgrades-bug-bounty-hunting-desc")}
@@ -595,7 +595,7 @@ export default async function Page(props: { params: Promise<Params> }) {
                   ).map((key, idx) => (
                     <li
                       key={key}
-                      className="border-border bg-background flex items-start gap-4 rounded-sm border p-4"
+                      className="border-border bg-background flex items-start gap-4 rounded-xs border p-4"
                     >
                       <span className="bg-primary/10 text-primary flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-bold">
                         {idx + 1}
@@ -617,7 +617,7 @@ export default async function Page(props: { params: Promise<Params> }) {
               </p>
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
                 {/* Low */}
-                <div className="border-border bg-background flex flex-col rounded-sm border p-6">
+                <div className="border-border bg-background flex flex-col rounded-xs border p-6">
                   <span className="mb-4 inline-flex w-fit rounded-full bg-green-500/10 px-3 py-1 text-sm font-semibold text-green-600 dark:text-green-400">
                     {t("page-upgrades-bug-bounty-severity-low-title")}
                   </span>
@@ -640,7 +640,7 @@ export default async function Page(props: { params: Promise<Params> }) {
                   </ul>
                 </div>
                 {/* Medium */}
-                <div className="border-border bg-background flex flex-col rounded-sm border p-6">
+                <div className="border-border bg-background flex flex-col rounded-xs border p-6">
                   <span className="mb-4 inline-flex w-fit rounded-full bg-yellow-500/10 px-3 py-1 text-sm font-semibold text-yellow-600 dark:text-yellow-400">
                     {t("page-upgrades-bug-bounty-severity-medium-title")}
                   </span>
@@ -663,7 +663,7 @@ export default async function Page(props: { params: Promise<Params> }) {
                   </ul>
                 </div>
                 {/* High */}
-                <div className="border-border bg-background flex flex-col rounded-sm border p-6">
+                <div className="border-border bg-background flex flex-col rounded-xs border p-6">
                   <span className="mb-4 inline-flex w-fit rounded-full bg-orange-500/10 px-3 py-1 text-sm font-semibold text-orange-600 dark:text-orange-400">
                     {t("page-upgrades-bug-bounty-severity-high-title")}
                   </span>
@@ -686,7 +686,7 @@ export default async function Page(props: { params: Promise<Params> }) {
                   </ul>
                 </div>
                 {/* Critical */}
-                <div className="border-border bg-background flex flex-col rounded-sm border p-6">
+                <div className="border-border bg-background flex flex-col rounded-xs border p-6">
                   <span className="mb-4 inline-flex w-fit rounded-full bg-red-500/10 px-3 py-1 text-sm font-semibold text-red-600 dark:text-red-400">
                     {t("page-upgrades-bug-bounty-severity-critical-title")}
                   </span>

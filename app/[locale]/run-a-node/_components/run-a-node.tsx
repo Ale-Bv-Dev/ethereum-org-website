@@ -82,7 +82,7 @@ const SoftwareHighlight = ({
 }: HTMLAttributes<HTMLHeadingElement>) => (
   <Center
     className={cn(
-      "border-border-high-contrast text-body relative isolate !ml-0 w-full flex-col-reverse gap-8 rounded-sm border p-8 ps-16 pe-16 after:absolute after:inset-0 after:-z-10 after:bg-inherit after:blur-xl after:content-[''] md:mx-24 md:flex-row",
+      "border-border-high-contrast text-body relative isolate !ml-0 w-full flex-col-reverse gap-8 rounded-xs border p-8 ps-16 pe-16 after:absolute after:inset-0 after:-z-10 after:bg-inherit after:blur-xl after:content-[''] md:mx-24 md:flex-row",
       className
     )}
     {...props}
@@ -331,7 +331,7 @@ const RunANodePage = ({
         <FlexContent>
           <VStack
             className={cn(
-              "relative mb-0 w-full gap-0 self-center rounded-sm border p-6 md:mb-4 md:w-[90%]",
+              "relative mb-0 w-full gap-0 self-center rounded-xs border p-6 md:mb-4 md:w-[90%]",
               "bg-linear-to-br from-blue-500/20 from-10% to-pink-600/20 to-90%"
             )}
           >
