@@ -5,8 +5,6 @@ import * as Sentry from "@sentry/nextjs"
 import "@rainbow-me/rainbowkit/styles.css"
 import "@/styles/global.css"
 
-import "@docsearch/css"
-
 type Props = {
   children: ReactNode
 }

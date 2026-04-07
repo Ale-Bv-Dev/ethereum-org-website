@@ -11,8 +11,6 @@ import { withNextThemes } from "./withNextThemes"
 
 import "../src/styles/global.css"
 
-import "@docsearch/css"
-
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
