@@ -1,7 +1,7 @@
 ---
 title: "Создание и развертывание смарт-контрактов"
 description: "Практическое руководство по написанию, тестированию и развертыванию смарт-контрактов в сети Эфириум."
-image: /images/developers/smart-contracts-hero.png
+image: /images/developers/smart-contracts-hero-v3.png
 alt: "Схема развертывания смарт-контракта"
 lang: ru
 emoji: ":computer:"
