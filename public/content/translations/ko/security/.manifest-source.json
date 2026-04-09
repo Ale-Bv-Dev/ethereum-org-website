@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceFile": "public/content/security/index.md",
-  "generatedAt": "2026-04-09T17:36:34.908Z",
+  "generatedAt": "2026-04-09T18:23:31.500Z",
   "rootHash": "264dbd8e0bca",
   "tree": {
     "contentHash": "2fe2ebeb67eb",
@@ -1279,5 +1279,5 @@
       "introduction"
     ]
   },
-  "sourceCommitSha": "edb029849b375a0f423705616652015bb894bd68"
+  "sourceCommitSha": "3ef91ef1bdd15d859780677a1865ac18bebba4f9"
 }
