@@ -6,7 +6,7 @@ lang: en
 
 # Ethereum security and scam prevention {#introduction}
 
-Rising interest in cryptocurrency brings with it growing risk from scammers and hackers. This article lays out some best practices to mitigate these risks.
+[Rising](/test/) interest in cryptocurrency brings with it growing risk from scammers and hackers. This article lays out some best practices to mitigate these risks.
 
 **Remember: No one from ethereum.org will ever contact you. Don’t reply to emails saying they’re from official Ethereum support.**
 
@@ -18,16 +18,19 @@ Rising interest in cryptocurrency brings with it growing risk from scammers and 
 
 Misunderstandings about how crypto works can lead to costly mistakes. For example, if someone pretends to be a customer service agent who can return lost ETH in exchange for your private keys, they are preying on people not understanding that [Ethereum](/) is a decentralized network lacking this kind of functionality. Educating yourself on how Ethereum works is a worthwhile investment.
 
-<DocLink href="/what-is-ethereum/">
+<DocLink href="/what-is-ethereum/test/">
   What is Ethereum?
 </DocLink>
 
 <DocLink href="/eth/">
   What is ether?
 </DocLink>
-<Divider />
 
 ## Wallet security {#wallet-security}
+
+```ts
+const test = "inert change test"
+```
 
 ### Never share your recovery phrase {#protect-private-keys}
 
@@ -35,7 +38,7 @@ Misunderstandings about how crypto works can lead to costly mistakes. For exampl
 
 Your recovery phrase (also called secret recovery phrase or seed phrase) is the master key to your wallet. Anyone who has it can access all of your accounts and drain every asset. Private keys work the same way for individual accounts. No legitimate service, support agent, or website will ever ask you for these.
 
-<DocLink href="/wallets/">
+<DocLink href="/wallets/" className="test">
   What's an Ethereum wallet?
 </DocLink>
 
@@ -126,7 +129,7 @@ As a general rule, staff will never communicate with you through private, unoffi
 - Never communicate outside an organization's designated channels
 
 <Alert variant="update">
-<AlertEmoji text=":lock:"/>
+<AlertEmoji text="🔒"/>
 <AlertContent>
 <AlertDescription>
     Beware: although support-style scams commonly happen on Discord, they can also be prevalent on any chat applications where crypto discussion happens, including email.
