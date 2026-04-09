@@ -1,11 +1,11 @@
 {
   "version": 1,
   "sourceFile": "public/content/test-incremental/index.md",
-  "generatedAt": "2026-04-09T01:04:40.184Z",
-  "rootHash": "2d87c07cbdb2",
+  "generatedAt": "2026-04-09T01:12:57.711Z",
+  "rootHash": "7bbbf285d5bb",
   "tree": {
     "contentHash": "fa3770bba9b6",
-    "anchorHash": "5a057e53a0cc",
+    "anchorHash": "fc01affed64d",
     "children": {
       "frontmatter:title": {
         "contentHash": "5e0f4e0d7562",
@@ -17,7 +17,7 @@
       },
       "frontmatter:image": {
         "contentHash": "e3b0c44298fc",
-        "anchorHash": "ed119744652a"
+        "anchorHash": "1ae8da8cd2d3"
       },
       "frontmatter:alt": {
         "contentHash": "c2ea701bd8df",
@@ -342,7 +342,7 @@
       },
       "deployment": {
         "contentHash": "49d447ab5732",
-        "anchorHash": "0ceb450ce434",
+        "anchorHash": "9d252471c934",
         "labelHash": "870a8ffd98f4",
         "children": {
           "_label": {
@@ -351,7 +351,7 @@
           },
           "networks-and-tools": {
             "contentHash": "a23edbc13886",
-            "anchorHash": "4ed1d9b4e73e",
+            "anchorHash": "6a3c4b564c49",
             "labelHash": "24932fdf5eba",
             "children": {
               "_label": {
@@ -400,11 +400,11 @@
               },
               "component:11": {
                 "contentHash": "4b9f7d802648",
-                "anchorHash": "f60cde9bb524",
+                "anchorHash": "dcb202e016cc",
                 "children": {
                   "attr:id": {
                     "contentHash": "e3b0c44298fc",
-                    "anchorHash": "7fdb0317189a"
+                    "anchorHash": "2f2d8811cda0"
                   }
                 }
               },
@@ -414,7 +414,7 @@
               },
               "component:13": {
                 "contentHash": "397da318ad9e",
-                "anchorHash": "b67c83ada26c",
+                "anchorHash": "c1363bdbf097",
                 "children": {
                   "attr:title": {
                     "contentHash": "ad77a28ab6fb",
@@ -422,7 +422,7 @@
                   },
                   "attr:emoji": {
                     "contentHash": "e3b0c44298fc",
-                    "anchorHash": "fe4b570e22cc"
+                    "anchorHash": "a4d984cc026b"
                   },
                   "prose:3": {
                     "contentHash": "cdf625a703f8",
@@ -775,5 +775,5 @@
       "further-reading"
     ]
   },
-  "sourceCommitSha": "2f933adb1900bb10a29cbcfd6545303f00162c17"
+  "sourceCommitSha": "82e52ad2417cdc45e0ecabb13019274a7dadbe63"
 }
