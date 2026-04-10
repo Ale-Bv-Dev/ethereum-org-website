@@ -1,11 +1,11 @@
 {
   "version": 1,
   "sourceFile": "public/content/security/index.md",
-  "generatedAt": "2026-04-10T03:46:55.951Z",
-  "rootHash": "264dbd8e0bca",
+  "generatedAt": "2026-04-10T04:32:30.401Z",
+  "rootHash": "f5a2c1e91618",
   "tree": {
-    "contentHash": "2fe2ebeb67eb",
-    "anchorHash": "989a950bdc1c",
+    "contentHash": "081313c4b688",
+    "anchorHash": "77e323f33254",
     "children": {
       "frontmatter:title": {
         "contentHash": "d9e12940a383",
@@ -20,8 +20,8 @@
         "anchorHash": "dbd3a49d0d90"
       },
       "introduction": {
-        "contentHash": "374419cfea89",
-        "anchorHash": "b3bbcb259c7b",
+        "contentHash": "5c661e02782d",
+        "anchorHash": "53d9c4507966",
         "labelHash": "d9e12940a383",
         "children": {
           "_label": {
@@ -37,8 +37,8 @@
             "anchorHash": "e3b0c44298fc"
           },
           "crypto-security": {
-            "contentHash": "3de823b1f6f3",
-            "anchorHash": "0085201f7e36",
+            "contentHash": "bd048d0c8cbe",
+            "anchorHash": "22dc09860c1e",
             "labelHash": "02f5216d2637",
             "children": {
               "_label": {
@@ -46,8 +46,8 @@
                 "anchorHash": "e3b0c44298fc"
               },
               "level-up-your-knowledge": {
-                "contentHash": "24795ee554d4",
-                "anchorHash": "d51c7b1db8c4",
+                "contentHash": "c60e3ceee7a4",
+                "anchorHash": "b871259f8db4",
                 "labelHash": "e467735b1caf",
                 "children": {
                   "_label": {
@@ -67,12 +67,16 @@
                     "anchorHash": "e3b0c44298fc"
                   },
                   "component:4": {
-                    "contentHash": "8c9cd4e1411f",
-                    "anchorHash": "7f28ba2ab395",
+                    "contentHash": "fddb6d59ec98",
+                    "anchorHash": "ef25bb982c39",
                     "children": {
                       "attr:href": {
                         "contentHash": "e3b0c44298fc",
                         "anchorHash": "b2b55c156bde"
+                      },
+                      "attr:className": {
+                        "contentHash": "e3b0c44298fc",
+                        "anchorHash": "9f86d081884c"
                       },
                       "prose:0": {
                         "contentHash": "ac6e184ddd15",
@@ -81,16 +85,17 @@
                     },
                     "childrenOrder": [
                       "attr:href",
+                      "attr:className",
                       "prose:0"
                     ]
                   },
                   "component:5": {
                     "contentHash": "b81d5b8f1eca",
-                    "anchorHash": "9d858e223537",
+                    "anchorHash": "05c95b7c04c7",
                     "children": {
                       "attr:href": {
                         "contentHash": "e3b0c44298fc",
-                        "anchorHash": "ed39dbd90c31"
+                        "anchorHash": "d66c46065aaf"
                       },
                       "prose:0": {
                         "contentHash": "34cf0a0dc30d",
@@ -101,10 +106,6 @@
                       "attr:href",
                       "prose:0"
                     ]
-                  },
-                  "component:6": {
-                    "contentHash": "e3b0c44298fc",
-                    "anchorHash": "e3b0c44298fc"
                   }
                 },
                 "childrenOrder": [
@@ -113,8 +114,7 @@
                   "link:0",
                   "prose:2",
                   "component:4",
-                  "component:5",
-                  "component:6"
+                  "component:5"
                 ]
               }
             },
@@ -124,13 +124,17 @@
             ]
           },
           "wallet-security": {
-            "contentHash": "cd26f620757f",
-            "anchorHash": "a4fc74035fb6",
+            "contentHash": "0290244c58cb",
+            "anchorHash": "084d53944f7b",
             "labelHash": "e9923e791b98",
             "children": {
               "_label": {
                 "contentHash": "e9923e791b98",
                 "anchorHash": "e3b0c44298fc"
+              },
+              "code-fence:1": {
+                "contentHash": "e3b0c44298fc",
+                "anchorHash": "cdf625562dca"
               },
               "protect-private-keys": {
                 "contentHash": "712273c956bb",
@@ -163,7 +167,7 @@
                       "prose:0"
                     ]
                   },
-                  "screenshot-private-keys": {
+                  "testing": {
                     "contentHash": "636774ffc92e",
                     "anchorHash": "4b9f7d802648",
                     "labelHash": "3c7a0a7975a2",
@@ -187,7 +191,7 @@
                   "_label",
                   "prose:0",
                   "component:2",
-                  "screenshot-private-keys"
+                  "testing"
                 ]
               },
               "use-hardware-wallet": {
@@ -295,6 +299,7 @@
             },
             "childrenOrder": [
               "_label",
+              "code-fence:1",
               "protect-private-keys",
               "use-hardware-wallet",
               "double-check-transactions",
@@ -303,7 +308,7 @@
           },
           "common-scams": {
             "contentHash": "64fa1e303f9e",
-            "anchorHash": "fc107edb7eaf",
+            "anchorHash": "9a67bc240245",
             "labelHash": "af68b4a5d599",
             "children": {
               "_label": {
@@ -417,7 +422,7 @@
               },
               "support-scams": {
                 "contentHash": "d1c8ce0c6fbe",
-                "anchorHash": "862c7dbf4bbb",
+                "anchorHash": "f398c4295500",
                 "labelHash": "c6ec94cd3d40",
                 "children": {
                   "_label": {
@@ -438,7 +443,7 @@
                   },
                   "component:4": {
                     "contentHash": "303ff679b031",
-                    "anchorHash": "95d6791c83b1",
+                    "anchorHash": "d6ef7cc4d71b",
                     "children": {
                       "attr:variant": {
                         "contentHash": "e3b0c44298fc",
@@ -446,11 +451,11 @@
                       },
                       "component:0": {
                         "contentHash": "4b9f7d802648",
-                        "anchorHash": "0fea193c6419",
+                        "anchorHash": "e0c798284d09",
                         "children": {
                           "attr:text": {
                             "contentHash": "e3b0c44298fc",
-                            "anchorHash": "a4d984cc026b"
+                            "anchorHash": "6ae1d2ee2e95"
                           }
                         }
                       },
@@ -1279,5 +1284,5 @@
       "introduction"
     ]
   },
-  "sourceCommitSha": "d4d6bb021589eee1a9bad35da99741c81c336549"
+  "sourceCommitSha": "ceac36ca231c65e678d2b150aa4c02e942f1059e"
 }
