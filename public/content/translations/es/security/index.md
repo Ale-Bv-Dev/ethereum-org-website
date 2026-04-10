@@ -1,5 +1,5 @@
 ---
-title: Seguridad en Ethereum y prevención de estafas
+title: "Seguridad en Ethereum y prevención de estafas"
 description: Mantenerse seguro en Ethereum
 lang: es
 ---
