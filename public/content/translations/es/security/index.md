@@ -39,7 +39,7 @@ Su frase de recuperación (también llamada frase de recuperación secreta o fra
   ¿Qué es una billetera de Ethereum?
 </DocLink>
 
-#### No tome capturas de pantalla de sus frases semilla/claves privadas {#screenshot-private-keys}
+#### No tome capturas de pantalla de sus frases semilla/claves privadas {#testing}
 
 Tomar capturas de pantalla de sus frases semilla o claves privadas podría sincronizarlas con un proveedor de datos en la nube, lo que podría hacerlas accesibles a los hackers. Obtener claves privadas de la nube es un vector de ataque común para los hackers.
 
