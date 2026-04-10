@@ -6,7 +6,7 @@ lang: es
 
 # Seguridad en Ethereum y prevención de estafas {#introduction}
 
-El creciente interés en las criptomonedas trae consigo un riesgo cada vez mayor por parte de estafadores y hackers. Este artículo expone algunas de las mejores prácticas para mitigar estos riesgos.
+El creciente interés en las criptomonedas trae consigo un riesgo cada vez mayor de estafadores y hackers. Este artículo expone algunas de las mejores prácticas para mitigar estos riesgos.
 
 **Recuerde: Nadie de ethereum.org se pondrá en contacto con usted. No responda a correos electrónicos que digan ser del soporte oficial de Ethereum.**
 
