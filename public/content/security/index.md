@@ -18,16 +18,19 @@ Rising interest in cryptocurrency brings with it growing risk from scammers and 
 
 Misunderstandings about how crypto works can lead to costly mistakes. For example, if someone pretends to be a customer service agent who can return lost ETH in exchange for your private keys, they are preying on people not understanding that [Ethereum](/) is a decentralized network lacking this kind of functionality. Educating yourself on how Ethereum works is a worthwhile investment.
 
-<DocLink href="/what-is-ethereum/">
+<DocLink href="/what-is-ethereum/" className="test">
   What is Ethereum?
 </DocLink>
 
-<DocLink href="/eth/">
+<DocLink href="/eth/test/">
   What is ether?
 </DocLink>
-<Divider />
 
 ## Wallet security {#wallet-security}
+
+```tsx
+const testing = "hello world"
+```
 
 ### Never share your recovery phrase {#protect-private-keys}
 
@@ -39,7 +42,7 @@ Your recovery phrase (also called secret recovery phrase or seed phrase) is the 
   What's an Ethereum wallet?
 </DocLink>
 
-#### Don't take screenshots of your seed phrases/private keys {#screenshot-private-keys}
+#### Don't take screenshots of your seed phrases/private keys {#testing}
 
 Screenshotting your seed phrases or private keys might sync them to a cloud data provider, which could make them accessible to hackers. Obtaining private keys from the cloud is a common attack vector for hackers.
 
@@ -126,7 +129,7 @@ As a general rule, staff will never communicate with you through private, unoffi
 - Never communicate outside an organization's designated channels
 
 <Alert variant="update">
-<AlertEmoji text=":lock:"/>
+<AlertEmoji text="🔒"/>
 <AlertContent>
 <AlertDescription>
     Beware: although support-style scams commonly happen on Discord, they can also be prevalent on any chat applications where crypto discussion happens, including email.
